@@ -19,6 +19,7 @@ I am passionate about JS infra, DevOps and tooling in general. Probably you alre
 - [hoardscope](https://github.com/7rulnik/hoardscope): disk space analyzer for macOS
 - [macos-app-cycle](https://github.com/7rulnik/macos-app-cycle): switch to a macOS app, or cycle through its windows
 - [xm-control](https://github.com/7rulnik/xm-control): unofficial Android app for Sony 1000XM headphones and earbuds
+- [dev-switch](https://github.com/7rulnik/dev-switch): Android switches and Quick Settings tiles for USB and wireless debugging and keeping the screen on
 - [asg-elevator-bot](https://github.com/7rulnik/asg-elevator-bot): Telegram bot for ASG (asg.ge) elevator access codes
 
 <br>
