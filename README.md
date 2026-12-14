@@ -6,7 +6,7 @@ I am passionate about JS infra, DevOps and tooling in general. Probably you alre
 
 **Things I've made or maintain**
 
-- [source-map-js](https://github.com/7rulnik/source-map-js): a `source-map` fork with a synchronous API, used by PostCSS
+- [source-map-js](https://github.com/7rulnik/source-map-js): a `source-map` fork with a synchronous API, used by PostCSS [![npm downloads](https://img.shields.io/npm/dw/source-map-js)](https://www.npmjs.com/package/source-map-js)
 - [hoardscope](https://github.com/7rulnik/hoardscope): disk space analyzer for macOS
 - [pebble-telegram-ringer](https://github.com/7rulnik/pebble-telegram-ringer): Telegram call alerts for Pebble watches
 - [postcss-flexibility](https://github.com/7rulnik/postcss-flexibility): PostCSS plugin for the Flexibility polyfill
