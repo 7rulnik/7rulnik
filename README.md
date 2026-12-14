@@ -37,8 +37,6 @@ I am passionate about JS infra, DevOps and tooling in general. Probably you alre
 
 - [Package managers: is there life beyond npm?](https://www.youtube.com/watch?v=RAFFHpjrwAs) (2021, in Russian) · [slides](https://github.com/7rulnik/talks/blob/main/2021-12-06-is-there-life-outside-of-npm/slides.pdf)
 
-**Elsewhere**
+---
 
-- [X](https://x.com/7rulnik)
-- [Bluesky](https://bsky.app/profile/7rulnik.bsky.social)
-- [Telegram channel](https://t.me/valya_reads_issue)
+Elsewhere: [X](https://x.com/7rulnik) · [Bluesky](https://bsky.app/profile/7rulnik.bsky.social) · [Telegram channel](https://t.me/valya_reads_issue)
