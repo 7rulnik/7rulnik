@@ -8,10 +8,13 @@ I am passionate about JS infra, DevOps and tooling in general. Probably you alre
 
 - [source-map-js](https://github.com/7rulnik/source-map-js): a `source-map` fork with a synchronous API, used by PostCSS <a href="https://www.npmjs.com/package/source-map-js"><img align="absmiddle" alt="npm downloads" src="https://img.shields.io/npm/dw/source-map-js"></a>
 - [postcss-flexibility](https://github.com/7rulnik/postcss-flexibility): PostCSS plugin for the Flexibility polyfill <a href="https://www.npmjs.com/package/postcss-flexibility"><img align="absmiddle" alt="npm downloads" src="https://img.shields.io/npm/dw/postcss-flexibility"></a>
+- [isomorphic-env-webpack-plugin](https://github.com/7rulnik/isomorphic-env-webpack-plugin): webpack plugin to pass environment variables from server to client
 
 **Apps**
 
 - [hoardscope](https://github.com/7rulnik/hoardscope): disk space analyzer for macOS
+- [macos-app-cycle](https://github.com/7rulnik/macos-app-cycle): switch to a macOS app, or cycle through its windows
+- [xm-control](https://github.com/7rulnik/xm-control): unofficial Android app for Sony 1000XM headphones and earbuds
 - [asg-elevator-bot](https://github.com/7rulnik/asg-elevator-bot): Telegram bot for ASG (asg.ge) elevator access codes
 
 **Pebble**
@@ -20,4 +23,8 @@ I am passionate about JS infra, DevOps and tooling in general. Probably you alre
 - [pebble-lullabet](https://github.com/7rulnik/pebble-lullabet): one random word to fall asleep with, in Russian and English
 - [pebble-langpack-ka](https://github.com/7rulnik/pebble-langpack-ka): Georgian language pack matched to the stock fonts
 
-Elsewhere: [X](https://x.com/7rulnik) · [Bluesky](https://bsky.app/profile/7rulnik.bsky.social) · [Telegram channel](https://t.me/valya_reads_issue) · [Talks](https://github.com/7rulnik/talks)
+**Talks**
+
+- [Package managers: is there life beyond npm?](https://www.youtube.com/watch?v=RAFFHpjrwAs) (2021, in Russian) · [slides](https://github.com/7rulnik/talks/blob/main/2021-12-06-is-there-life-outside-of-npm/slides.pdf)
+
+Elsewhere: [X](https://x.com/7rulnik) · [Bluesky](https://bsky.app/profile/7rulnik.bsky.social) · [Telegram channel](https://t.me/valya_reads_issue)
