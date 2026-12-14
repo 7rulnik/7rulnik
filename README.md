@@ -8,7 +8,7 @@ I am passionate about JS infra, DevOps and tooling in general. Probably you alre
 
 - [source-map-js](https://github.com/7rulnik/source-map-js): a `source-map` fork with a synchronous API, used by PostCSS <a href="https://www.npmjs.com/package/source-map-js"><img align="absmiddle" alt="npm downloads" src="https://img.shields.io/npm/dw/source-map-js"></a>
 - [postcss-flexibility](https://github.com/7rulnik/postcss-flexibility): PostCSS plugin for the Flexibility polyfill <a href="https://www.npmjs.com/package/postcss-flexibility"><img align="absmiddle" alt="npm downloads" src="https://img.shields.io/npm/dw/postcss-flexibility"></a>
-- [isomorphic-env-webpack-plugin](https://github.com/7rulnik/isomorphic-env-webpack-plugin): webpack plugin to pass environment variables from server to client
+- [isomorphic-env-webpack-plugin](https://github.com/7rulnik/isomorphic-env-webpack-plugin): webpack plugin to pass environment variables from server to client <a href="https://www.npmjs.com/package/isomorphic-env-webpack-plugin"><img align="absmiddle" alt="npm downloads" src="https://img.shields.io/npm/dw/isomorphic-env-webpack-plugin"></a>
 
 **Apps**
 
