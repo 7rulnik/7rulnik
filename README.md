@@ -1,6 +1,8 @@
-### Hi, I'm Valentin
+### Hi there!
 
-JS engineer at [Aviasales](https://aviasales.com), based in Tbilisi.
+I am Valentin Semirulnik, JS engineer at [Aviasales](https://aviasales.com), based in Tbilisi, Georgia.
+
+I am passionate about JS infra, DevOps and tooling in general. Probably you already use at least one tool that has my contribution ☺️
 
 **Things I've made or maintain**
 
@@ -9,4 +11,4 @@ JS engineer at [Aviasales](https://aviasales.com), based in Tbilisi.
 - [pebble-telegram-ringer](https://github.com/7rulnik/pebble-telegram-ringer): Telegram call alerts for Pebble watches
 - [postcss-flexibility](https://github.com/7rulnik/postcss-flexibility): PostCSS plugin for the Flexibility polyfill
 
-Elsewhere: [Bluesky](https://bsky.app/profile/7rulnik.bsky.social) · [X](https://x.com/7rulnik) · [Telegram channel](https://t.me/valya_reads_issue) · [Talks](https://github.com/7rulnik/talks)
+Elsewhere: [X](https://x.com/7rulnik) · [Bluesky](https://bsky.app/profile/7rulnik.bsky.social) · [Telegram channel](https://t.me/valya_reads_issue) · [Talks](https://github.com/7rulnik/talks)
