@@ -23,6 +23,16 @@ I am passionate about JS infra, DevOps and tooling in general. Probably you alre
 - [pebble-lullabet](https://github.com/7rulnik/pebble-lullabet): one random word to fall asleep with, in Russian and English
 - [pebble-langpack-ka](https://github.com/7rulnik/pebble-langpack-ka): Georgian language pack matched to the stock fonts
 
+**Contributed to**
+
+- [PostCSS](https://github.com/postcss/postcss/pull/1515): switched it to source-map-js
+- [Storybook](https://github.com/storybookjs/storybook/pulls?q=is%3Apr+is%3Amerged+author%3A7rulnik): webpack 5 builder and core fixes
+- [Vitest](https://github.com/vitest-dev/vitest/pulls?q=is%3Apr+is%3Amerged+author%3A7rulnik): HTML reporter and cache fixes
+- [Yarn](https://github.com/yarnpkg/berry/pull/1341): environment variables in `.yarnrc.yml`
+- [Puppeteer](https://github.com/puppeteer/puppeteer/pull/7546): Apple Silicon Chromium support
+- [Effector](https://github.com/search?q=org%3Aeffector+author%3A7rulnik+is%3Apr+is%3Amerged&type=pullrequests): HMR in ESM mode for the SWC plugin, newer typescript-eslint support for the ESLint plugin
+- Smaller fixes in [webpack](https://github.com/webpack/webpack/pulls?q=is%3Apr+is%3Amerged+author%3A7rulnik), [undici](https://github.com/nodejs/undici/pull/4840), [napi-rs](https://github.com/napi-rs/napi-rs/pull/2907), [loadable-components](https://github.com/gregberge/loadable-components/pulls?q=is%3Apr+is%3Amerged+author%3A7rulnik), [dependency-cruiser](https://github.com/sverweij/dependency-cruiser/pull/993) and [Cyberduck](https://github.com/iterate-ch/cyberduck/pull/18666)
+
 **Talks**
 
 - [Package managers: is there life beyond npm?](https://www.youtube.com/watch?v=RAFFHpjrwAs) (2021, in Russian) · [slides](https://github.com/7rulnik/talks/blob/main/2021-12-06-is-there-life-outside-of-npm/slides.pdf)
