@@ -12,6 +12,12 @@ I am passionate about JS infra, DevOps and tooling in general. Probably you alre
 **Apps**
 
 - [hoardscope](https://github.com/7rulnik/hoardscope): disk space analyzer for macOS
+- [asg-elevator-bot](https://github.com/7rulnik/asg-elevator-bot): Telegram bot for ASG (asg.ge) elevator access codes
+
+**Pebble**
+
 - [pebble-telegram-ringer](https://github.com/7rulnik/pebble-telegram-ringer): Telegram call alerts for Pebble watches
+- [pebble-lullabet](https://github.com/7rulnik/pebble-lullabet): one random word to fall asleep with, in Russian and English
+- [pebble-langpack-ka](https://github.com/7rulnik/pebble-langpack-ka): Georgian language pack matched to the stock fonts
 
 Elsewhere: [X](https://x.com/7rulnik) · [Bluesky](https://bsky.app/profile/7rulnik.bsky.social) · [Telegram channel](https://t.me/valya_reads_issue) · [Talks](https://github.com/7rulnik/talks)
